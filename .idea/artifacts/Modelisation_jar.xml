@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Modelisation:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Modelisation_jar</output-path>
+    <root id="archive" name="Modelisation.jar">
+      <element id="module-output" name="Modelisation" />
+      <element id="extracted-dir" path="$USER_HOME$/OneDrive/Desktop/SAISION 4 AUTOMNE 2025/Modélisation et Conception Orientée Objet/sqlite-jdbc-3.51.0.0.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>

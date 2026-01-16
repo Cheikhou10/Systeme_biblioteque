@@ -1,0 +1,16 @@
+BIBLIOTHEQUE UQO
+Recu d'emprunt
+Date: 27/11/2025 17:31
+
+Usager: Jean Tremblay
+Compte: jean123
+
+Documents empruntes: 1
+
+1. Les Miserables
+   Auteur: Victor Hugo
+   RFID: 789012
+   Date de retour: 2025-12-18
+
+Merci d'avoir utilise la borne de pret automatique!
+N'oubliez pas de retourner vos documents a temps.

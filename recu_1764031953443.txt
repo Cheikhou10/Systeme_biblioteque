@@ -1,0 +1,16 @@
+BIBLIOTHEQUE UQO
+Recu d'emprunt
+Date: 24/11/2025 18:52
+
+Usager: Jean Tremblay
+Compte: jean123
+
+Documents empruntes: 1
+
+1. La Peste
+   Auteur: Albert Camus
+   RFID: 123456
+   Date de retour: 2025-12-15
+
+Merci d'avoir utilise la borne de pret automatique!
+N'oubliez pas de retourner vos documents a temps.
